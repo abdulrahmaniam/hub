@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f2ee" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      name="description"
+      content="A small birthday surprise made for someone special."
+    />
+    <title>Happy Birthday</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topline">
+        <a class="wordmark" href="./" aria-label="Birthday gift home">a little something</a>
+        <span class="topline-note">made just for you</span>
+      </header>
+
+      <section class="welcome" aria-labelledby="welcome-title">
+        <div class="paper-mark" aria-hidden="true">
+          <span class="mark-line"></span>
+          <span class="mark-heart">for you</span>
+          <span class="mark-line"></span>
+        </div>
+
+        <h1 id="welcome-title">Happy Birthday</h1>
+        <p class="subtitle">A small place to celebrate those I care about.</p>
+
+        <form id="claim-form" class="claim-form" novalidate>
+          <label for="guest-name">Enter your name to claim your gift</label>
+          <div class="input-row">
+            <input
+              id="guest-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              maxlength="5"
+              minlength="5"
+              autocapitalize="none"
+              spellcheck="false"
+              placeholder="Your name"
+              aria-describedby="form-message"
+              required
+            />
+            <button type="submit">Enter</button>
+          </div>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="quiet-note">Take your time. This little gift will wait.</p>
+      </section>
+
+      <footer class="page-footer">
+        <span>For one person, with love.</span>
+        <span class="footer-mark" aria-hidden="true">A</span>
+      </footer>
+    </main>
+  </body>
+</html>
